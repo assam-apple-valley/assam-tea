@@ -173,7 +173,7 @@ export default function HomePage() {
               <p>
                 Before any tea earns the Assam Apple Valley name, it goes
                 through the same time-honoured cupping ritual followed by
-                professional tea tasters across Assam.
+                professional Tea tasters at Cochin.
               </p>
             </div>
             <ol className="tasting-steps">
